@@ -1,38 +1,16 @@
-# About me! 👇
+![Jason Le](banner.svg)
 
-<div align="center">
- <h2>👋 Hi! I'm Jason.
-  <br>
-   <br>
-  I'm a programmer who does front-end web development, algorithms, and data structures.
- </h2>
-</div>
-    
-```json
-{
-  "name": "Jason",
-  "gender": "M",
-  "focus": ["web dev", "competitive programming"],
-  "stack": {
-    "languages": ["JavaScript", "Java", "TypeScript"],
-    "frameworks": ["NextJS", "Tailwind CSS"],
-    "libraries": ["ReactJS", "Framer Motion"]
-  }
-}
-```
+building [alfred](https://meetalfred.app), an AI that lives in your mac's notch. founder of [ciphon](https://ciphonai.com).
 
+### currently building
 
-<!--
-**LifeEdge/LifeEdge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**alfred** - [meetalfred.app](https://meetalfred.app)<br/>
+an AI assistant that lives in the Mac notch<br/>
+technical track prize, teens hack houston
 
-Here are some ideas to get you started:
+**ciphon** - [ciphonai.com](https://ciphonai.com)<br/>
+find professors by research topic, see their papers and funding, email them
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+[jasonle.vc](https://jasonle.vc)
